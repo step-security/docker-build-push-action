@@ -1,0 +1,17 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "docker/build-push-action",
+    "synced_tag": "v7.4.0",
+    "synced_commit": "c3c9e263c25d99ce0380d002d59b67737d91b0dc",
+    "archived": false
+  },
+  "build": {
+    "package_manager": "yarn@4.15.0",
+    "node_version": "24",
+    "script": "build"
+  }
+}
